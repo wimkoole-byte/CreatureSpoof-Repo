@@ -1,0 +1,8 @@
+Origin: https://JOUWGEBRUIKERSNAAM.github.io/CreatureSpoof-Repo/
+Label: CreatureSpoof Repository
+Suite: stable
+Version: 1.0
+Codename: creature-spoof
+Architectures: iphoneos-arm64
+Components: main
+Description: CreatureSpoof developer repository
